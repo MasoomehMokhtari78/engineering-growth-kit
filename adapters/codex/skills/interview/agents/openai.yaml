@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Interview"
+  short_description: "Practice a technical interview using project evidence"
+  default_prompt: "Use $interview to interview me about a project decision one question at a time."

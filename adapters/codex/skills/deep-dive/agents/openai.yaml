@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Deep Dive"
+  short_description: "Trace a mechanism from first principles to code"
+  default_prompt: "Use $deep-dive to explain how this component works from first principles."

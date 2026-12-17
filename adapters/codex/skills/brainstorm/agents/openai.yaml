@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Brainstorm"
+  short_description: "Explore a problem before choosing a solution"
+  default_prompt: "Use $brainstorm to explore the problem behind my proposed feature."

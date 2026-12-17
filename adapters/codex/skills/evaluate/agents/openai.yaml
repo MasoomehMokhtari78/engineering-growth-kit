@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Evaluate"
+  short_description: "Measure quality against explicit acceptance criteria"
+  default_prompt: "Use $evaluate to assess the current system against its acceptance criteria."

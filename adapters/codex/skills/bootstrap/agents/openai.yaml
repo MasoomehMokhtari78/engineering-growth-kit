@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Bootstrap"
+  short_description: "Set up project-specific engineering guidance"
+  default_prompt: "Use $bootstrap to inspect this project and establish a lightweight engineering framework."

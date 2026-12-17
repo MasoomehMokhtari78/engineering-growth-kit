@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Code Review"
+  short_description: "Review a change for defects and regressions"
+  default_prompt: "Use $code-review to review the current diff for concrete regressions."

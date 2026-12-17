@@ -6,6 +6,8 @@ A lightweight, agent-agnostic framework for turning coding agents into technical
 
 ## Quick start
 
+Using Codex? [Install 12 Engineering Growth skills](adapters/codex/README.md) once and use them across your projects.
+
 Copy [the bootstrap prompt](prompts/bootstrap.md) into your coding agent in your project, or merge the [scaffold](scaffold/) into your repository. Preserve existing instructions. No dependencies required.
 
 ## Why?
