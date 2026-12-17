@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Experiment"
+  short_description: "Design a controlled comparison with a baseline"
+  default_prompt: "Use $experiment to design a controlled experiment for my hypothesis."

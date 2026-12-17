@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · System Design"
+  short_description: "Design a system around constraints and failures"
+  default_prompt: "Use $system-design to design a system for the workload I describe."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Decision"
+  short_description: "Compare options and record a technical decision"
+  default_prompt: "Use $decision to help me decide between the proposed alternatives."

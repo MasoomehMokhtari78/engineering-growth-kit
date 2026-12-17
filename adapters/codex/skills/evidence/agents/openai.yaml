@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Evidence"
+  short_description: "Document verifiable contributions and their limits"
+  default_prompt: "Use $evidence to turn this work into a defensible evidence record."

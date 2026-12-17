@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Growth Review"
+  short_description: "Assess demonstrated skills and plan focused practice"
+  default_prompt: "Use $growth-review to review my recent engineering growth from available evidence."

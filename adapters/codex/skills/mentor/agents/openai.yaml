@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Growth · Mentor"
+  short_description: "Practice a concept through guided questioning"
+  default_prompt: "Use $mentor to coach me through one unfamiliar part of this project."
