@@ -2,17 +2,37 @@
 
 **Build software with AI. Build engineering judgment along the way.**
 
-A lightweight, agent-agnostic framework for turning coding agents into technical mentors and evidence-driven engineering partners.
+Coding agents can help you ship a feature without necessarily helping you understand its design. Engineering Growth Kit is a lightweight, agent-agnostic framework that helps you use those agents as technical mentors while retaining ownership of engineering decisions.
+
+Use it to challenge assumptions, compare alternatives, design experiments, review implementations and practice explaining your decisions.
+
+## See the difference
+
+Suppose you need to add search to an application.
+
+| Implementation-only request | Engineering Growth workflow |
+| --- | --- |
+| "Add semantic search with BGE and a vector database." | Define the retrieval problem and compare lexical, semantic and hybrid approaches. |
+| Accept the generated implementation. | Ask the agent to explain trade-offs and challenge your assumptions. |
+| Check whether the feature runs. | Evaluate ranking quality and latency against a baseline before choosing an approach. |
+
+This is an illustrative workflow, not a measured benchmark. The goal is to make the decision yourself with better evidence.
 
 ## Quick start
 
-Using Codex? [Install 12 Engineering Growth skills](adapters/codex/README.md) once and use them across your projects.
+Choose one setup:
 
-Copy [the bootstrap prompt](prompts/bootstrap.md) into your coding agent in your project, or merge the [scaffold](scaffold/) into your repository. Preserve existing instructions. No dependencies required.
+- **Any coding agent:** Copy the [bootstrap prompt](prompts/bootstrap.md) into your agent in your project.
+- **Codex:** [Install 12 Engineering Growth skills](adapters/codex/README.md) once and use them across projects.
+- **Repository-level setup:** Merge the [scaffold](scaffold/) into your repository, preserving existing instructions.
 
-## Why?
+No dependencies required.
 
-Shipping code is not the same as understanding why an architecture works, when to choose a model, or how to validate a decision. Retain ownership of consequential decisions while using AI to accelerate implementation.
+Then try this with a real feature:
+
+> Before implementing this feature, help me identify the important engineering decisions. Compare reasonable alternatives, explain their trade-offs, and ask me to choose. Suggest a way to validate the decision before we proceed.
+
+For routine tasks, say “Implementation mode; proceed directly.”
 
 ## What's included
 
@@ -21,14 +41,14 @@ Shipping code is not the same as understanding why an architecture works, when t
 - [Examples](examples/) and [agent adapters](adapters/).
 - [Competency model](docs/competency-model.md) and [evidence model](docs/evidence-model.md).
 
-## Everyday use
+## Contribute
 
-Ask your agent to brainstorm before selecting technology, challenge your architecture, design a baseline experiment, or interview you on your implementation. For routine work, say “Implementation mode; proceed directly.”
+Try the kit on a real project and share what worked or what got in your way. Useful contributions include practical examples, improved prompts, agent adapters and documentation fixes.
 
-For example, rather than requesting BGE and a vector database, define the retrieval problem, compare lexical and semantic baselines, measure ranking quality and latency, then select an approach.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a change.
 
 ## Limitations
 
 A feature in a repository is not proof of personal mastery. This is a self-assessment aid, not a certification or substitute for human mentorship. Validate agent advice independently. Never fabricate results or disclose confidential data.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
